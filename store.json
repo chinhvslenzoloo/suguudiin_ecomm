@@ -1,0 +1,9 @@
+{
+  "categories": ["Shoes", "Clothes", "Electronics"],
+  "products": [
+    {"id": 1, "name": "Running Shoes", "price": 120000, "category": "Shoes"},
+    {"id": 2, "name": "T-Shirt", "price": 35000, "category": "Clothes"},
+    {"id": 3, "name": "Headphones", "price": 85000, "category": "Electronics"}
+  ],
+  "cart": []
+}
